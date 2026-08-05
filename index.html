@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Character Encoding & Responsive Viewport Meta Tags -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TechNova | Web Technology Assignment</title>
+
+    <!-- Google Fonts for Modern Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- =========================================================================
+         HEADER & NAVIGATION BAR
+         ========================================================================= -->
+    <header class="header" id="main-header">
+      <div class="container nav-container" id="nav-container">
+        <!-- Website Brand / Logo -->
+        <a href="#home" class="logo" id="site-logo">
+          TechNova<span class="logo-dot">.</span>
+        </a>
+
+        <!-- Main Navigation Links -->
+        <nav class="navbar" id="navbar" aria-label="Main Navigation">
+          <ul class="nav-list" id="nav-list">
+            <li class="nav-item" id="nav-item-home">
+              <a href="#home" class="nav-link active" id="nav-link-home">Home</a>
+            </li>
+            <li class="nav-item" id="nav-item-about">
+              <a href="#about" class="nav-link" id="nav-link-about">About</a>
+            </li>
+            <li class="nav-item" id="nav-item-services">
+              <a href="#services" class="nav-link" id="nav-link-services">Services</a>
+            </li>
+            <li class="nav-item" id="nav-item-contact">
+              <a href="#contact" class="nav-link" id="nav-link-contact">Contact</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- =========================================================================
+         MAIN CONTENT AREA
+         ========================================================================= -->
+    <main id="main-content">
+      <!-- -----------------------------------------------------------------------
+           HERO SECTION
+           ----------------------------------------------------------------------- -->
+      <section class="hero-section" id="home">
+        <div class="container hero-container" id="hero-container">
+          <div class="hero-content" id="hero-content">
+            <span class="hero-badge" id="hero-badge">Web Tech Assignment &bull; 2026</span>
+            <h1 class="hero-title" id="hero-heading">Welcome to TechNova Solutions</h1>
+            <p class="hero-description" id="hero-desc">
+              Building modern, responsive, and user-friendly digital experiences
+              using foundational HTML5 and CSS3 technologies.
+            </p>
+            <!-- Call to Action Buttons -->
+            <div class="hero-buttons" id="hero-cta-buttons">
+              <a href="#contact" class="btn btn-primary" id="btn-get-started">Get Started</a>
+              <a href="#about" class="btn btn-secondary" id="btn-learn-more">Learn More</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- -----------------------------------------------------------------------
+           ABOUT SECTION
+           ----------------------------------------------------------------------- -->
+      <section class="section about-section" id="about">
+        <div class="container" id="about-container">
+          <!-- Section Title Header -->
+          <div class="section-header" id="about-section-header">
+            <h2 class="section-title" id="about-title">About Us</h2>
+            <div class="title-underline" id="about-underline"></div>
+            <p class="section-subtitle" id="about-subtitle">
+              Learn more about our project goals and development philosophy.
+            </p>
+          </div>
+
+          <!-- About Grid Layout (Text + Image) -->
+          <div class="about-content" id="about-content">
+            <div class="about-text" id="about-text-wrapper">
+              <p class="about-paragraph" id="about-p1">
+                We are a passionate team of engineering students learning modern web development
+                principles. Our primary focus is on understanding core web architectures, writing
+                semantic HTML markup, and crafting flexible CSS layouts that adapt seamlessly
+                across desktops, tablets, and smartphones.
+              </p>
+              <p class="about-paragraph" id="about-p2">
+                This website is created as part of the 2nd Year B.Tech Web Technology course
+                assignment. It demonstrates key concepts such as the CSS Box Model, Flexbox,
+                CSS Grid, media queries, and accessible web standards without external libraries.
+              </p>
+
+              <!-- Highlights list -->
+              <div class="about-highlights" id="about-highlights-list">
+                <div class="highlight-item" id="highlight-responsive">
+                  <span class="highlight-bullet">&#10003;</span>
+                  <span>100% Mobile &amp; Tablet Compatible</span>
+                </div>
+                <div class="highlight-item" id="highlight-semantic">
+                  <span class="highlight-bullet">&#10003;</span>
+                  <span>Semantic HTML5 &amp; Clean Code Structure</span>
+                </div>
+                <div class="highlight-item" id="highlight-pure-css">
+                  <span class="highlight-bullet">&#10003;</span>
+                  <span>Pure CSS3 Layouts (Flexbox &amp; Grid)</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- About Illustration / Image -->
+            <div class="about-image-wrapper" id="about-image-container">
+              <img
+                src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80"
+                alt="Student Developers Collaborating on Web Project"
+                class="about-image"
+                id="about-featured-image"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- -----------------------------------------------------------------------
+           SERVICES SECTION
+           ----------------------------------------------------------------------- -->
+      <section class="section services-section" id="services">
+        <div class="container" id="services-container">
+          <!-- Section Title Header -->
+          <div class="section-header" id="services-section-header">
+            <h2 class="section-title" id="services-title">Our Services</h2>
+            <div class="title-underline" id="services-underline"></div>
+            <p class="section-subtitle" id="services-subtitle">
+              Fundamental capabilities and web technology skills we offer.
+            </p>
+          </div>
+
+          <!-- 3-Column Services Cards Grid -->
+          <div class="services-grid" id="services-card-grid">
+            <!-- Service Card 1 -->
+            <div class="service-card" id="service-card-webdev">
+              <div class="service-icon-box" id="service-icon-web">&#128187;</div>
+              <h3 class="service-title" id="service-title-web">Web Development</h3>
+              <p class="service-description" id="service-desc-web">
+                Creating clean, well-structured, and standards-compliant websites using modern HTML5
+                and CSS3 best practices.
+              </p>
+            </div>
+
+            <!-- Service Card 2 -->
+            <div class="service-card" id="service-card-uiux">
+              <div class="service-icon-box" id="service-icon-design">&#127912;</div>
+              <h3 class="service-title" id="service-title-design">Responsive UI/UX</h3>
+              <p class="service-description" id="service-desc-design">
+                Crafting intuitive user interfaces with mobile-first layouts that look sharp and
+                consistent on all screen sizes.
+              </p>
+            </div>
+
+            <!-- Service Card 3 -->
+            <div class="service-card" id="service-card-perf">
+              <div class="service-icon-box" id="service-icon-speed">&#9889;</div>
+              <h3 class="service-title" id="service-title-perf">Performance &amp; Accessibility</h3>
+              <p class="service-description" id="service-desc-perf">
+                Ensuring lightweight asset loading, fast render times, clear color contrast, and
+                keyboard accessibility.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- -----------------------------------------------------------------------
+           CONTACT SECTION
+           ----------------------------------------------------------------------- -->
+      <section class="section contact-section" id="contact">
+        <div class="container" id="contact-container">
+          <!-- Section Title Header -->
+          <div class="section-header" id="contact-section-header">
+            <h2 class="section-title" id="contact-title">Contact Us</h2>
+            <div class="title-underline" id="contact-underline"></div>
+            <p class="section-subtitle" id="contact-subtitle">
+              Have a question or feedback? Leave a message and we'll get back to you!
+            </p>
+          </div>
+
+          <!-- Contact Wrapper (Info Card + Form) -->
+          <div class="contact-wrapper" id="contact-wrapper">
+            <!-- Contact Information Sidebar -->
+            <div class="contact-info-card" id="contact-info-card">
+              <h3 class="contact-info-title" id="contact-info-title">Get In Touch</h3>
+              <p class="contact-info-desc" id="contact-info-desc">
+                Feel free to reach out for project queries, assignment discussions, or web
+                technology feedback.
+              </p>
+
+              <div class="contact-details" id="contact-details-list">
+                <div class="contact-detail-item" id="contact-item-student">
+                  <div class="contact-detail-icon" id="icon-student">&#127891;</div>
+                  <div class="contact-detail-text">
+                    <h4>Department</h4>
+                    <p>Computer Science &amp; Engineering</p>
+                  </div>
+                </div>
+
+                <div class="contact-detail-item" id="contact-item-email">
+                  <div class="contact-detail-icon" id="icon-email">&#9993;</div>
+                  <div class="contact-detail-text">
+                    <h4>Email</h4>
+                    <p>student@college.edu</p>
+                  </div>
+                </div>
+
+                <div class="contact-detail-item" id="contact-item-location">
+                  <div class="contact-detail-icon" id="icon-location">&#128205;</div>
+                  <div class="contact-detail-text">
+                    <h4>Location</h4>
+                    <p>Tech Campus, Web Tech Lab 304</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form-card" id="contact-form-card">
+              <form class="contact-form" id="contact-form" action="#" method="POST">
+                <!-- Name Input Field -->
+                <div class="form-group" id="form-group-name">
+                  <label for="name" class="form-label" id="label-name">Full Name</label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="e.g. Rahul Sharma"
+                    required
+                    class="form-control"
+                  />
+                </div>
+
+                <!-- Email Input Field -->
+                <div class="form-group" id="form-group-email">
+                  <label for="email" class="form-label" id="label-email">Email Address</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="e.g. rahul@example.com"
+                    required
+                    class="form-control"
+                  />
+                </div>
+
+                <!-- Message Textarea Field -->
+                <div class="form-group" id="form-group-message">
+                  <label for="message" class="form-label" id="label-message">Your Message</label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    placeholder="Write your message here..."
+                    required
+                    class="form-control"
+                  ></textarea>
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit" class="btn btn-primary btn-block" id="submit-btn">
+                  Send Message
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- =========================================================================
+         FOOTER
+         ========================================================================= -->
+    <footer class="footer" id="main-footer">
+      <div class="container footer-container" id="footer-container">
+        <p class="copyright-text" id="copyright-text">
+          &copy; 2026 TechNova &bull; Web Technology Assignment (2nd Year B.Tech). All rights reserved.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "name": "Web Technology Assignment",
+  "description": "A clean, modern, and fully responsive HTML and CSS homepage created for a college Web Technology assignment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
